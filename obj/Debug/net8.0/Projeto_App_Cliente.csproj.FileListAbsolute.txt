@@ -1,0 +1,15 @@
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\bin\Debug\net8.0\Projeto_App_Cliente.exe
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\bin\Debug\net8.0\Projeto_App_Cliente.deps.json
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\bin\Debug\net8.0\Projeto_App_Cliente.runtimeconfig.json
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\bin\Debug\net8.0\Projeto_App_Cliente.dll
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\bin\Debug\net8.0\Projeto_App_Cliente.pdb
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\obj\Debug\net8.0\Projeto_App_Cliente.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\obj\Debug\net8.0\Projeto_App_Cliente.AssemblyInfoInputs.cache
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\obj\Debug\net8.0\Projeto_App_Cliente.AssemblyInfo.cs
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\obj\Debug\net8.0\Projeto_App_Cliente.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\obj\Debug\net8.0\Projeto_App_Cliente.sourcelink.json
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\obj\Debug\net8.0\Projeto_App_Cliente.dll
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\obj\Debug\net8.0\refint\Projeto_App_Cliente.dll
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\obj\Debug\net8.0\Projeto_App_Cliente.pdb
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\obj\Debug\net8.0\Projeto_App_Cliente.genruntimeconfig.cache
+C:\Users\Gabriel Teles\Desktop\Projeto_App_Cliente\obj\Debug\net8.0\ref\Projeto_App_Cliente.dll
